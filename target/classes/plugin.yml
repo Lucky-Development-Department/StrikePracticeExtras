@@ -1,0 +1,15 @@
+name: StrikePracticeExtras
+version: '0.0.1'
+main: me.molfordan.strikePracticeExtras.StrikePracticeExtras
+api-version: '1.8'
+depend: [StrikePractice]
+commands:
+  buildmode:
+    permission: strikepracticeextras.buildmode
+    usage: /buildmode
+  ffaban:
+    permission: strikepracticeextras.ffaban
+    usage: /ffaban <player> [duration] [reason]
+  ffaunban:
+    permission: strikepracticeextras.ffaunban
+    usage: /ffaunban <player>
